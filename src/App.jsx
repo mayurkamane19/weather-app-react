@@ -14,7 +14,7 @@ function App() {
   const [loading, setLoading] = useState(false);
   const [darkMode, setDarkMode] = useState(false);
 
-  const API_KEY = "1e6cff2ca782ae07fed8c8389f4fca78";
+  const API_KEY = "YOUR API KEY ";
 
   const getAQI = async (lat, lon) => {
     try {
